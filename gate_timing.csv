@@ -1,0 +1,3 @@
+experiment,n_gated,compute_ms_per_image,total_ms_per_image
+Full minus gate,0,5.707587115070404,6.942135126028256
+Full RobustGate,328,16.789682380821844,18.01178311506852

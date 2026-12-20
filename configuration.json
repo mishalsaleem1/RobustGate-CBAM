@@ -1,0 +1,13 @@
+{
+  "epochs": 20,
+  "batch_size": 32,
+  "lr": 0.0001,
+  "split_seed": 42,
+  "primary_seed": 42,
+  "focal_gamma": 2.0,
+  "gate_tau": 0.9,
+  "run_targeted": true,
+  "run_second_seed": false,
+  "architecture": "VGG16_CBAM, five CBAM blocks",
+  "pretrained": true
+}
